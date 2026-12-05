@@ -6,7 +6,7 @@ Author: Rafia Abrar (modelling and evaluation)
 - [ ] Random 70/15/15 train/validation/test split, seed 42
 - [ ] Split done before any fitting
 - [ ] Models fitted on train only, tuned on validation only
-- [ ] Test set used once, only for the final model
+- [ ] Test set opened once, at the end; each reported model is scored on it once
 
 ## 2. Target
 - [ ] Models trained on log(price_pkr)
@@ -26,7 +26,9 @@ Author: Rafia Abrar (modelling and evaluation)
 ## 5. Success targets
 - [ ] R2 on log(price) at least 0.90 on the test set
 - [ ] Tuning guide: validation MAE below 500,002 PKR
-- [ ] Final comparison: baseline and final model both scored once on the test set; final model test MAE at least 20% below baseline test MAE
+- [ ] Decision (made before opening test.csv): the final model uses the app's features (no variant, because the app form has no variant input), and the official baseline is Linear Regression on the same features (no variant)
+- [ ] MAE at least 20% below the baseline MAE on the test set. Report both comparisons: baseline with variant (val 625,002, guide 500,002) and baseline without variant (val 769,617, guide 615,694)
+- [ ] Week 14: score three models once each on test: baseline (with variant), baseline (no variant), final RF (no variant)
 - [ ] Estimate, segment and verdict shown in under 5 seconds
 - [ ] At least 80% of 20 test cars within 20% of a current listing
 - [ ] At least 3 outside testers finish the task without help

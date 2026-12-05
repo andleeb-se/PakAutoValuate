@@ -100,4 +100,4 @@ The app form has no variant input. The final model is therefore the Random Fores
 | 20 | 2 | 325,243 | 506,506 | 181,263 | 3.89 | 6.57 |
 ## Conclusion (Rafia, own words)
 
-[WRITE 3 TO 4 SENTENCES HERE]
+The best Random Forest with the variant column reached a validation MAE of 472,454 PKR, which is 24.4% below the baseline (625,002), while the best Gradient Boosting (505,424) did not get below the 500,002 guide. Because the app form has no variant input, the final model is the Random Forest without variant (validation MAE 501,023, median error 6.75%). It is 34.9% below the no-variant baseline (769,617) but 1,021 PKR above the 500,002 guide, so I report both comparisons. The tree models overfit (train MAE 213,344 against validation MAE 501,023), and the official comparison will be made on the test set in Week 14.

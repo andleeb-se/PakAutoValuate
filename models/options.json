@@ -1,0 +1,622 @@
+{
+ "brands": [
+  "Toyota",
+  "Suzuki",
+  "Honda",
+  "Daihatsu",
+  "KIA",
+  "Hyundai",
+  "Nissan",
+  "Haval",
+  "Changan",
+  "MG",
+  "Mercedes Benz",
+  "Mitsubishi",
+  "Audi",
+  "DFSK",
+  "Tank",
+  "BMW",
+  "Jaecoo",
+  "BYD",
+  "Jetour",
+  "Proton",
+  "Peugeot",
+  "Chery",
+  "Mazda",
+  "FAW",
+  "JAC",
+  "BAIC",
+  "Lexus",
+  "Porsche"
+ ],
+ "models": {
+  "Aion": [],
+  "Audi": [],
+  "BAIC": [
+   "BJ40"
+  ],
+  "BMW": [],
+  "BYD": [
+   "Atto"
+  ],
+  "Changan": [
+   "Oshan",
+   "Alsvin",
+   "Karvaan"
+  ],
+  "Chery": [
+   "Tiggo"
+  ],
+  "Chevrolet": [],
+  "Chrysler": [],
+  "DFSK": [
+   "Glory"
+  ],
+  "Daewoo": [],
+  "Daihatsu": [
+   "Mira",
+   "Cuore",
+   "Move",
+   "Rocky",
+   "Hijet",
+   "Taft"
+  ],
+  "Datsun": [],
+  "Deepal": [],
+  "Dodge": [],
+  "Dongfeng": [],
+  "FAW": [],
+  "Ford": [],
+  "Haval": [
+   "H6",
+   "Jolion"
+  ],
+  "Honda": [
+   "Civic",
+   "City",
+   "Vezel",
+   "BR-V",
+   "N Wgn",
+   "HR-V",
+   "Accord",
+   "Fit",
+   "N One",
+   "Life"
+  ],
+  "Hummer": [],
+  "Hyundai": [
+   "Tucson",
+   "Sonata",
+   "Santro",
+   "Elantra",
+   "Santa Fe"
+  ],
+  "Isuzu": [],
+  "JAC": [
+   "T9"
+  ],
+  "JMEV": [],
+  "JW Forland": [],
+  "Jaecoo": [
+   "J5"
+  ],
+  "Jeep": [],
+  "Jetour": [
+   "Dashing"
+  ],
+  "KIA": [
+   "Sportage",
+   "Picanto",
+   "Stonic",
+   "Sorento"
+  ],
+  "Kaiyi": [],
+  "Land Rover": [],
+  "Lexus": [],
+  "MG": [
+   "HS"
+  ],
+  "MINI": [],
+  "Mazda": [],
+  "Mercedes Benz": [
+   "C Class",
+   "E Class"
+  ],
+  "Mitsubishi": [
+   "Ek",
+   "Pajero",
+   "Lancer"
+  ],
+  "Nissan": [
+   "Dayz",
+   "Note",
+   "Moco",
+   "Sunny",
+   "Leaf",
+   "Clipper"
+  ],
+  "Peugeot": [
+   "2008"
+  ],
+  "Porsche": [],
+  "Prince": [],
+  "Proton": [
+   "X70"
+  ],
+  "Smart": [],
+  "Subaru": [],
+  "Suzuki": [
+   "Cultus",
+   "Mehran",
+   "Alto",
+   "Wagon R",
+   "Swift",
+   "Bolan",
+   "Liana",
+   "Every",
+   "Khyber",
+   "Baleno",
+   "Hustler",
+   "Margalla",
+   "FX",
+   "Every Wagon",
+   "Jimny",
+   "Ravi",
+   "Fronx"
+  ],
+  "Tank": [
+   "500"
+  ],
+  "Tesla": [],
+  "Toyota": [
+   "Corolla",
+   "Yaris",
+   "Vitz",
+   "Prado",
+   "Passo",
+   "Land Cruiser",
+   "Prius",
+   "Raize",
+   "Hilux",
+   "Fortuner",
+   "Aqua",
+   "Premio",
+   "Corolla Cross",
+   "Mark",
+   "Surf",
+   "Belta",
+   "C-HR",
+   "Pixis"
+  ],
+  "United": [],
+  "Willys": [],
+  "iCAUR": []
+ },
+ "model_counts": {
+  "Aion": {
+   "UT": 1
+  },
+  "Audi": {
+   "A5": 8,
+   "A4": 7,
+   "e-tron": 7,
+   "A3": 5,
+   "A6": 4,
+   "Q7": 1
+  },
+  "BAIC": {
+   "BJ40": 14
+  },
+  "BMW": {
+   "7 Series": 8,
+   "5 Series": 4,
+   "3 Series": 3,
+   "X1": 3,
+   "i4": 3,
+   "X5": 2,
+   "iX3": 1,
+   "2 Series": 1
+  },
+  "BYD": {
+   "Atto": 15,
+   "Shark": 7,
+   "Seal": 1,
+   "Sealion": 1
+  },
+  "Changan": {
+   "Oshan": 51,
+   "Alsvin": 36,
+   "Karvaan": 28,
+   "Kalam": 1,
+   "M9": 1
+  },
+  "Chery": {
+   "Tiggo": 16,
+   "QQ": 1
+  },
+  "Chevrolet": {
+   "Joy": 3,
+   "Optra": 2,
+   "Exclusive": 1
+  },
+  "Chrysler": {
+   "300": 1
+  },
+  "DFSK": {
+   "Glory": 25,
+   "Convoy": 1
+  },
+  "Daewoo": {
+   "Racer": 2
+  },
+  "Daihatsu": {
+   "Mira": 111,
+   "Cuore": 61,
+   "Move": 27,
+   "Rocky": 25,
+   "Hijet": 14,
+   "Taft": 13,
+   "Charade": 8,
+   "Tanto": 7,
+   "Copen": 6,
+   "Mira Custom": 4,
+   "Terios": 4,
+   "Boon": 4,
+   "Cast": 3,
+   "Esse": 2,
+   "Atrai": 2,
+   "Charmant": 1,
+   "Thor": 1
+  },
+  "Datsun": {
+   "120": 2
+  },
+  "Deepal": {
+   "S05": 6,
+   "S07": 2
+  },
+  "Dodge": {
+   "Ram": 1
+  },
+  "Dongfeng": {
+   "VIGO": 1
+  },
+  "FAW": {
+   "V2": 9,
+   "X-PV": 5,
+   "Carrier": 1
+  },
+  "Ford": {
+   "F": 5
+  },
+  "Haval": {
+   "H6": 91,
+   "Jolion": 27
+  },
+  "Honda": {
+   "Civic": 670,
+   "City": 577,
+   "Vezel": 77,
+   "BR-V": 54,
+   "N Wgn": 35,
+   "HR-V": 24,
+   "Accord": 18,
+   "Fit": 14,
+   "N One": 11,
+   "Life": 11,
+   "N Box": 9,
+   "Insight": 7,
+   "Grace": 5,
+   "Freed": 5,
+   "Cross": 3,
+   "CR-Z": 3,
+   "Airwave": 2,
+   "CR-V": 2,
+   "Shuttle": 1,
+   "Acty": 1,
+   "Spike": 1,
+   "N-Van": 1,
+   "Z": 1,
+   "Stream": 1
+  },
+  "Hummer": {
+   "H2": 2
+  },
+  "Hyundai": {
+   "Tucson": 85,
+   "Sonata": 45,
+   "Santro": 43,
+   "Elantra": 40,
+   "Santa Fe": 14,
+   "Palisade": 1,
+   "Shehzore": 1
+  },
+  "Isuzu": {
+   "D-Max": 2
+  },
+  "JAC": {
+   "T9": 12,
+   "X200": 2
+  },
+  "JMEV": {
+   "EV3": 1
+  },
+  "JW Forland": {
+   "C-10": 1
+  },
+  "Jaecoo": {
+   "J5": 15,
+   "J7": 9,
+   "J6": 1
+  },
+  "Jeep": {
+   "Wrangler": 3,
+   "M": 1,
+   "Renegade": 1,
+   "CJ": 1,
+   "Gladiator": 1,
+   "Cherokee": 1
+  },
+  "Jetour": {
+   "Dashing": 12,
+   "T2": 7,
+   "X70": 1
+  },
+  "KIA": {
+   "Sportage": 160,
+   "Picanto": 52,
+   "Stonic": 36,
+   "Sorento": 27,
+   "Carnival": 8,
+   "Spectra": 4,
+   "Rio": 2,
+   "Classic": 2,
+   "EV5": 1,
+   "Pride": 1
+  },
+  "Kaiyi": {
+   "e-Qute": 1
+  },
+  "Land Rover": {
+   "Range Rover": 4,
+   "Defender": 2
+  },
+  "Lexus": {
+   "LX": 8,
+   "RX Series": 5
+  },
+  "MG": {
+   "HS": 81,
+   "ZS": 8,
+   "4": 1
+  },
+  "MINI": {
+   "Aceman": 1
+  },
+  "Mazda": {
+   "Flair": 6,
+   "Scrum": 4,
+   "Carol": 4,
+   "Axela": 1,
+   "RX8": 1
+  },
+  "Mercedes Benz": {
+   "C Class": 36,
+   "E Class": 36,
+   "S Class": 7,
+   "CLA Class": 3,
+   "CLS Class": 2,
+   "SLK Class": 1,
+   "GLA Class": 1,
+   "G Class": 1,
+   "EQC": 1
+  },
+  "Mitsubishi": {
+   "Ek": 31,
+   "Pajero": 21,
+   "Lancer": 17,
+   "eK": 6,
+   "Mirage": 5,
+   "Minicab": 2,
+   "Minica": 2,
+   "I": 1,
+   "L200": 1,
+   "Galant": 1
+  },
+  "Nissan": {
+   "Dayz": 69,
+   "Note": 15,
+   "Moco": 13,
+   "Sunny": 12,
+   "Leaf": 12,
+   "Clipper": 10,
+   "Juke": 7,
+   "Roox": 7,
+   "Kicks": 6,
+   "Serena": 6,
+   "AD": 5,
+   "Patrol": 4,
+   "X": 3,
+   "Wingroad": 3,
+   "Sakura": 3,
+   "Pino": 2,
+   "Otti": 2,
+   "March": 2,
+   "350Z": 1,
+   "Ariya": 1
+  },
+  "Peugeot": {
+   "2008": 18
+  },
+  "Porsche": {
+   "Taycan": 5,
+   "Cayenne": 4,
+   "Panamera": 1
+  },
+  "Prince": {
+   "Pearl": 8,
+   "K07": 1
+  },
+  "Proton": {
+   "X70": 10,
+   "Saga": 9,
+   "Wira": 1
+  },
+  "Smart": {
+   "Forfour": 1
+  },
+  "Subaru": {
+   "Stella": 4,
+   "Pleo": 2
+  },
+  "Suzuki": {
+   "Cultus": 377,
+   "Mehran": 358,
+   "Alto": 346,
+   "Wagon R": 227,
+   "Swift": 175,
+   "Bolan": 67,
+   "Liana": 35,
+   "Every": 33,
+   "Khyber": 32,
+   "Baleno": 25,
+   "Hustler": 23,
+   "Margalla": 19,
+   "FX": 18,
+   "Every Wagon": 15,
+   "Jimny": 14,
+   "Ravi": 13,
+   "Fronx": 11,
+   "Ciaz": 8,
+   "Potohar": 6,
+   "Xbee": 6,
+   "Alto Lapin": 5,
+   "APV": 4,
+   "MR": 3,
+   "Spacia": 2,
+   "Cervo": 1,
+   "Kei": 1,
+   "Vitara": 1
+  },
+  "Tank": {
+   "500": 25
+  },
+  "Tesla": {
+   "Model": 1
+  },
+  "Toyota": {
+   "Corolla": 837,
+   "Yaris": 179,
+   "Vitz": 178,
+   "Prado": 132,
+   "Passo": 105,
+   "Land Cruiser": 102,
+   "Prius": 95,
+   "Raize": 84,
+   "Hilux": 82,
+   "Fortuner": 74,
+   "Aqua": 74,
+   "Premio": 24,
+   "Corolla Cross": 22,
+   "Mark": 20,
+   "Surf": 17,
+   "Belta": 16,
+   "C-HR": 15,
+   "Pixis": 12,
+   "Corolla Fielder": 9,
+   "Platz": 9,
+   "Sienta": 9,
+   "Hiace": 8,
+   "Camry": 8,
+   "Crown": 8,
+   "Roomy": 7,
+   "Harrier": 4,
+   "Rush": 3,
+   "Tundra": 3,
+   "Corona": 2,
+   "Voxy": 2,
+   "Porte": 2,
+   "Wish": 2,
+   "Fj": 2,
+   "iQ": 2,
+   "Coaster": 2,
+   "Dyna": 2,
+   "ISIS": 2,
+   "Probox": 1,
+   "bZ4X": 1,
+   "Tank": 1,
+   "Gaia": 1,
+   "Estima": 1,
+   "Noah": 1,
+   "Allion": 1,
+   "Ractis": 1,
+   "Kluger": 1,
+   "IST": 1,
+   "Rav4": 1,
+   "Town": 1,
+   "Starlet": 1,
+   "4": 1
+  },
+  "United": {
+   "Bravo": 4
+  },
+  "Willys": {
+   "M38": 2,
+   "MB": 1
+  },
+  "iCAUR": {
+   "V27": 1
+  }
+ },
+ "cities": [
+  "Lahore",
+  "Karachi",
+  "Islamabad",
+  "Rawalpindi",
+  "Faisalabad",
+  "Multan",
+  "Peshawar",
+  "Gujranwala",
+  "Sialkot",
+  "Sargodha",
+  "Hyderabad",
+  "Abbottabad",
+  "Wah Cantt",
+  "Bahawalpur",
+  "Mardan",
+  "Jhelum",
+  "Gujrat",
+  "Quetta",
+  "Okara",
+  "Sahiwal",
+  "Rahim Yar Khan",
+  "Sheikhupura",
+  "Mansehra",
+  "Haripur",
+  "Mandi Bahauddin",
+  "Kharian",
+  "Swabi",
+  "Hafizabad",
+  "Mirpur Ak",
+  "Chakwal",
+  "Attock",
+  "Bahawalnagar",
+  "Jhang",
+  "Toba Tek Singh",
+  "Dgkhan",
+  "Kohat"
+ ],
+ "fuels": [
+  "Petrol",
+  "Hybrid",
+  "Diesel",
+  "PHEV",
+  "Electric",
+  "CNG",
+  "LPG"
+ ],
+ "transmissions": [
+  "Automatic",
+  "Manual"
+ ]
+}

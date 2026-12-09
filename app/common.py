@@ -11,7 +11,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.evaluate import deal_verdict  # noqa: E402
-from src.predict import OTHER, load_assets  # noqa: E402
+from src.predict import OTHER, load_assets, load_segmenter  # noqa: E402
 
 NOTICE = ("Estimates come from past listings, can be wrong, and must not be "
           "the only basis for a financial decision.")
@@ -86,6 +86,12 @@ VERDICT_STYLE = {
     "Fair Price": ("#FEF3C7", "#78350F", "#D97706"),
     "Overpriced": ("#FEE2E2", "#7F1D1D", "#DC2626"),
 }
+
+
+@st.cache_resource
+def get_segmenter():
+    """Load the K-Means segmenter once per server start."""
+    return load_segmenter()
 
 
 @st.cache_resource
@@ -167,6 +173,18 @@ def show_result(estimate, low, high, asking, coverage):
         f'{_bar(low, estimate, high, asking)}'
         f'<div class="pav-hero-note">The range comes from validation errors: about '
         f'{coverage} of test cars fell inside it.</div></div>', unsafe_allow_html=True)
+
+
+SEGMENT_INFO = {
+    "High-Mileage Older Budget": "Older cars with high mileage and smaller engines.",
+    "Low-Mileage Newer Daily": "Newer cars with lower mileage and everyday engines.",
+    "Large-Engine Premium": "Larger engines, usually higher priced cars.",
+}
+
+
+def show_segment(name):
+    """Show the market segment (K-Means) the car belongs to."""
+    st.info(f"**Market segment: {name}.** {SEGMENT_INFO.get(name, '')}")
 
 
 def show_verdict(asking, estimate):

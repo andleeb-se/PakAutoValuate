@@ -2,9 +2,10 @@
 
 import streamlit as st
 
-from common import (MODEL_ERROR, card, get_assets, show_chips, show_hero,
-                    show_notice, show_reliability, show_result, show_verdict)
-from src.predict import (OTHER, estimate_price, likely_range,
+from common import (MODEL_ERROR, card, get_assets, get_segmenter, show_chips,
+                    show_hero, show_notice, show_reliability, show_result,
+                    show_segment, show_verdict)
+from src.predict import (OTHER, car_segment, estimate_price, likely_range,
                          reliability_notes, validate_inputs)
 
 show_hero()
@@ -58,6 +59,11 @@ if st.button("Estimate price", type="primary", use_container_width=True):
 
         show_chips(car)
         show_result(estimate, low, high, asking, price_range["coverage"])
+        try:
+            segmenter, segment_names = get_segmenter()
+            show_segment(car_segment(segmenter, segment_names, car))
+        except Exception:  # segment is extra: never stop the estimate
+            pass
         show_verdict(asking, estimate)
         for note in reliability_notes(options, brand, car_model, fuel, estimate):
             show_reliability(note)

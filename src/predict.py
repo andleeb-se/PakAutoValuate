@@ -11,6 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 MODEL_PATH = ROOT / "models" / "best_model_rf_no_variant.joblib"
 OPTIONS_PATH = ROOT / "models" / "options.json"
 RANGE_PATH = ROOT / "models" / "range.json"
+SEGMENT_PATH = ROOT / "models" / "kmeans_segments.joblib"
+SEGMENT_NAMES_PATH = ROOT / "models" / "segment_names.json"
+SEGMENT_FEATURES = ["year", "mileage_km", "engine_cc"]   # price is not used
 FEATURES = ["year", "mileage_km", "engine_cc", "brand", "model", "city",
             "fuel_type", "transmission"]
 OTHER = "Other"
@@ -74,3 +77,16 @@ def reliability_notes(options, brand, model_name, fuel, estimate):
     if count < MIN_MODEL_LISTINGS:
         notes.append("We have very few listings for this model, so the estimate is less reliable.")
     return notes
+
+
+def load_segmenter():
+    """Load the saved K-Means pipeline and the segment names."""
+    segmenter = joblib.load(SEGMENT_PATH)
+    raw = json.loads(SEGMENT_NAMES_PATH.read_text(encoding="utf-8"))
+    return segmenter, {int(k): v for k, v in raw.items()}
+
+
+def car_segment(segmenter, names, car):
+    """Market segment name for one car (year, mileage and engine only)."""
+    row = pd.DataFrame([car])[SEGMENT_FEATURES]
+    return names[int(segmenter.predict(row)[0])]

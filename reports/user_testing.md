@@ -18,7 +18,7 @@ Tasks:
 | --- | --- | --- | --- |
 | T1 | University student | Laptop | 11 December 2026 |
 | T2 | University student | Laptop | 11 December 2026 |
-| T3 | University student, non-technical | Mobile phone | 11 December 2026 |
+| T3 | Non-technical user (not a student) | Mobile phone | 11 December 2026 |
 
 ## Results
 
@@ -45,4 +45,4 @@ The team also measured the deployed app with a phone stopwatch, from pressing th
 - The app worked on both laptop and mobile, and a non-technical tester used it without help.
 - Most common problem: none reported.
 - Change made after testing: none needed.
-- Limitation: all three testers were university students, so older users were not tested.
+- Limitation: only three testers, two of them university students and only one non-technical user, so the results may not hold for all kinds of users.

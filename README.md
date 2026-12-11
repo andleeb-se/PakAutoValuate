@@ -168,7 +168,7 @@ Year and engine size matter most. Mileage matters little, probably because most 
 
 **App response time.** On the deployed app, the estimate, segment and verdict appeared in under 3 seconds in the team's 5 stopwatch tries, and in about 2 seconds for all three testers on laptop and mobile (goal: under 5 seconds, **met**). The first load after the app has been idle is slower, because Streamlit Community Cloud puts the app to sleep.
 
-**User testing.** 3 of 3 outside testers finished all tasks without help on 11 December 2026 (goal: 3, **met**). All three were university students, one of them non-technical; two used a laptop and one used a mobile phone. All three understood the error message for invalid input, and no tester got stuck, so no change was needed. All testers were university students, so older users were not tested. Details: `reports/user_testing.md`.
+**User testing.** 3 of 3 outside testers finished all tasks without help on 11 December 2026 (goal: 3, **met**). Two testers were university students and one was a non-technical user (not a student); two used a laptop and one used a mobile phone. All three understood the error message for invalid input, and no tester got stuck, so no change was needed. With only three testers and one non-technical user, the results may not hold for all kinds of users. Details: `reports/user_testing.md`.
 
 ## 8. Deal verdict rule
 

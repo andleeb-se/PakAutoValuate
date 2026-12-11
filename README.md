@@ -39,7 +39,7 @@ PakAutoValuate/
 ├── app/                  Streamlit app (app.py, common.py, views/, assets/)
 ├── data/                 README only (the CSV is not committed, see data/README.md)
 ├── models/               Saved model and small JSON files used by the app
-├── notebooks/            01 EDA and cleaning, 02 baseline, 03 tuning, 04 segments and final test
+├── notebooks/            01 EDA and cleaning, 02 baseline, 03 tuning, 04 segments and final test, 05 Week 15 analysis
 ├── reports/              Result tables, figures and the 20-listing check
 ├── src/                  Reusable code (preprocess, split, evaluate, predict, ...)
 ├── .streamlit/           App theme settings
@@ -71,7 +71,7 @@ The app opens at <http://localhost:8501>. The saved model in `models/` is loaded
 
 1. Download the dataset (steps in [data/README.md](data/README.md)) and place `pakwheels_used_cars_2026_clean.csv` in `data/`.
 2. Install the extra libraries: `python -m pip install -r requirements-dev.txt`
-3. Run `notebooks/01_eda_cleaning.ipynb`, then `02_baseline.ipynb`, `03_tuning.ipynb` and `04_segments_final_test.ipynb` from top to bottom.
+3. Run `notebooks/01_eda_cleaning.ipynb`, then `02_baseline.ipynb`, `03_tuning.ipynb`, `04_segments_final_test.ipynb` and `05_week15_analysis.ipynb` from top to bottom.
 
 The data split is 70/15/15 (train/validation/test) with `random_state=42`. The tuning notebook was run on Google Colab.
 
@@ -134,6 +134,42 @@ We collected 20 current PakWheels listings (separate from the training data) and
 - Three cars were more than 20% off: Daihatsu Hijet 2021 (+46.9%), Toyota Mark X 2008 (+30.5%) and Mercedes Benz E Class 2008 (+29.5%). These are import or luxury cars with little training data.
 - Listing prices are asking prices, not sale prices.
 
+### Further evaluation (train and validation only)
+
+Full code and tables: `notebooks/05_week15_analysis.ipynb`.
+
+**Overfitting check.** Train MAE is 213,344 PKR and validation MAE is 501,023 PKR (2.3 times higher), so the Random Forest fits the training cars very closely. The test MAE (488,901) is close to the validation MAE, so it still works on new cars. A larger `min_samples_leaf` (5) shrinks the gap but makes validation MAE worse (569,317), so we kept the more accurate model.
+
+**Feature importance** (permutation importance on validation, drop in R² on log price):
+
+| Feature | Importance |
+| --- | --- |
+| year | 0.620 |
+| engine_cc | 0.517 |
+| transmission | 0.186 |
+| brand | 0.056 |
+| model | 0.054 |
+| fuel_type | 0.019 |
+| mileage_km | 0.008 |
+| city | 0.003 |
+
+Year and engine size matter most. Mileage matters little, probably because most of its information is already in the year. Figure: `reports/figures/fig6_feature_importance.png`.
+
+**Error analysis** (15 worst validation cars, `reports/error_analysis_worst15_val.csv`):
+
+- 9 of the 15 are rare models with fewer than 10 training listings.
+- 14 of the 15 are over-estimated: on rare, cheap and old cars the model guesses too high.
+- Median error is 14.0% for rare models vs 6.4% for common models, 26.5% for electric cars and 12.7% for cars under PKR 2 million.
+- One likely data error was found: a Toyota Hilux 2026 listed as Electric with 0 cc.
+
+**10% verdict limit.** The median validation error is 6.75%, and 65.5% of validation cars are within 10% (87.0% within 20%). The 10% limit is wider than the typical error, but a verdict close to the 10% edge is uncertain, which is why the app also shows the likely range.
+
+**Invalid input and rare cars.** Every invalid input (no model, year 1975, 900,000 km, 50 cc, a text asking price) shows a clear message and the app does not crash. Unseen model and city names do not crash the model. A single prediction takes a few milliseconds.
+
+**App response time.** Estimate, segment and verdict appear in ___ seconds on the deployed app (goal: under 5 seconds).
+
+**User testing.** ___ of 3 outside testers finished the task without help (goal: 3). Details: `reports/user_testing.md`.
+
 ## 8. Deal verdict rule
 
 - **Great Deal:** asking price is more than 10% below the estimate.
@@ -152,6 +188,8 @@ The "likely range" comes from the validation errors of the final model (about 80
   - Estimates for electric cars, rare luxury cars and models with few listings are less reliable (the app shows a warning).
   - About 77% of listings come from the five biggest cities, so small cities have less data.
   - Imported and old luxury cars (for example Daihatsu Hijet, Toyota Mark X, old Mercedes) were the largest errors in the 20-listing check.
+  - Cheap cars (under PKR 2 million) and models with few listings have about twice the typical error, and the model tends to over-estimate them.
+  - Some listings contain errors (for example a Toyota Hilux 2026 listed as Electric with 0 cc).
 - **Not for:** the only basis of a financial decision. The app shows this notice on every result.
 
 ## 10. AI-use statement

@@ -9,7 +9,7 @@ Instructor: Dr. Ahmad Mustafa
 - **Track:** B (Product Development)
 - **Team:** Andleeb (4694-FOC/BSSE/F 23, team lead), Rafia Abrar (4703-FOC/BSSE/F 23)
 - **Live demo:** https://pakautovaluate-xialworcios7d5brzm3grq.streamlit.app
-- **Demo video:** [add link here in Week 16]
+- **Demo video:** [https://drive.google.com/file/d/1yfoo1YFIPZ7XLDU1Aa_1PbYQQ4gqvvy1/view?usp=drivesdk]
 
 ## 1. Problem
 

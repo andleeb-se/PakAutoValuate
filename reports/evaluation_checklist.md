@@ -33,7 +33,7 @@ Author: Rafia Abrar (modelling and evaluation)
 - [x] Week 14: score three models once each on test: baseline (with variant), baseline (no variant), final RF (no variant)
 - [x] Estimate, segment and verdict shown in under 5 seconds (deployed app: under 3 seconds in the team's 5 stopwatch tries, and about 2 seconds for all three testers on laptop and mobile, met; the first load after the app has been idle is slower because Streamlit Cloud puts the app to sleep)
 - [x] At least 80% of 20 test cars within 20% of a current listing (9 December 2026: 17 of 20 = 85%, met; median difference 3.1%; asking price inside the likely range for 16 of 20; see `reports/pakwheels_live_20_FINAL_2026-12-09_checked.csv`)
-- [x] At least 3 outside testers finish the task without help (3 of 3 finished all tasks without help on 11 December 2026, met; one tester was non-technical; tested on laptop and mobile; details in `reports/user_testing.md`)
+- [x] At least 3 outside testers finish the task without help (3 of 3 finished all tasks without help on 11 December 2026, met; two university students and one non-technical user; tested on laptop and mobile; details in `reports/user_testing.md`)
 
 ## 6. Deal verdict rule
 - [x] Great Deal: asking price more than 10% below the estimate

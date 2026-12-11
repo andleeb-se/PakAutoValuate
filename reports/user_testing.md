@@ -18,7 +18,7 @@ Tasks:
 | --- | --- | --- | --- |
 | T1 | University student | Laptop | 11 December 2026 |
 | T2 | University student | Laptop | 11 December 2026 |
-| T3 | University student | Mobile phone | 11 December 2026 |
+| T3 | University student, non-technical | Mobile phone | 11 December 2026 |
 
 ## Results
 
@@ -32,7 +32,7 @@ Tasks:
 
 - **T1:** No problems reported; the error message was clear.
 - **T2:** No problems reported.
-- **T3:** No problems reported; the app worked on a mobile phone.
+- **T3:** No problems reported; the app worked on a mobile phone and was easy to use without a technical background.
 
 ## Response time
 
@@ -42,7 +42,7 @@ The team also measured the deployed app with a phone stopwatch, from pressing th
 
 - 3 of 3 testers finished all tasks without help (goal: at least 3) → **met**
 - Response time: about 2 seconds for testers, under 3 seconds in the team's 5 tries (goal: under 5 seconds) → **met**
-- The app worked on both laptop and mobile.
+- The app worked on both laptop and mobile, and a non-technical tester used it without help.
 - Most common problem: none reported.
 - Change made after testing: none needed.
-- Limitation: all three testers were university students, so older or less technical users were not tested.
+- Limitation: all three testers were university students, so older users were not tested.

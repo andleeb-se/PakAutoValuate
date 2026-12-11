@@ -136,7 +136,7 @@ We collected 20 current PakWheels listings (separate from the training data) and
 
 ### Further evaluation (train and validation only)
 
-Full code and tables: `notebooks/05_week15_analysis.ipynb`.
+Full code and tables: `notebooks/05_analysis.ipynb`.
 
 **Overfitting check.** Train MAE is 213,344 PKR and validation MAE is 501,023 PKR (2.3 times higher), so the Random Forest fits the training cars very closely. The test MAE (488,901) is close to the validation MAE, so it still works on new cars. A larger `min_samples_leaf` (5) shrinks the gap but makes validation MAE worse (569,317), so we kept the more accurate model.
 

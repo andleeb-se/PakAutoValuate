@@ -40,7 +40,7 @@ PakAutoValuate/
 ├── data/                 README only (the CSV is not committed, see data/README.md)
 ├── models/               Saved model and small JSON files used by the app
 ├── notebooks/            01 EDA and cleaning, 02 baseline, 03 tuning, 04 segments and final test, 05 Week 15 analysis
-├── reports/              Result tables, figures and the 20-listing check
+├── reports/              Result tables, figures, the 20-listing check and user testing
 ├── src/                  Reusable code (preprocess, split, evaluate, predict, ...)
 ├── .streamlit/           App theme settings
 ├── requirements.txt      Libraries needed to run the app
@@ -71,7 +71,7 @@ The app opens at <http://localhost:8501>. The saved model in `models/` is loaded
 
 1. Download the dataset (steps in [data/README.md](data/README.md)) and place `pakwheels_used_cars_2026_clean.csv` in `data/`.
 2. Install the extra libraries: `python -m pip install -r requirements-dev.txt`
-3. Run `notebooks/01_eda_cleaning.ipynb`, then `02_baseline.ipynb`, `03_tuning.ipynb`, `04_segments_final_test.ipynb` and `05_week15_analysis.ipynb` from top to bottom.
+3. Run `notebooks/01_eda_cleaning.ipynb`, then `02_baseline.ipynb`, `03_tuning.ipynb`, `04_segments_final_test.ipynb` and `05_analysis.ipynb` from top to bottom.
 
 The data split is 70/15/15 (train/validation/test) with `random_state=42`. The tuning notebook was run on Google Colab.
 
@@ -166,9 +166,9 @@ Year and engine size matter most. Mileage matters little, probably because most 
 
 **Invalid input and rare cars.** Every invalid input (no model, year 1975, 900,000 km, 50 cc, a text asking price) shows a clear message and the app does not crash. Unseen model and city names do not crash the model. A single prediction takes a few milliseconds.
 
-**App response time.** Estimate, segment and verdict appear in ___ seconds on the deployed app (goal: under 5 seconds).
+**App response time.** On the deployed app, the estimate, segment and verdict appeared in under 3 seconds in the team's 5 stopwatch tries, and in about 2 seconds for all three testers on laptop and mobile (goal: under 5 seconds, **met**). The first load after the app has been idle is slower, because Streamlit Community Cloud puts the app to sleep.
 
-**User testing.** ___ of 3 outside testers finished the task without help (goal: 3). Details: `reports/user_testing.md`.
+**User testing.** 3 of 3 outside testers (university students, two on laptop and one on mobile) finished all tasks without help on 11 December 2026 (goal: 3, **met**). All three understood the error message for invalid input, and no tester got stuck, so no change was needed. All testers were university students, so older or less technical users were not tested. Details: `reports/user_testing.md`.
 
 ## 8. Deal verdict rule
 

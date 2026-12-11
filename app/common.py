@@ -21,7 +21,7 @@ ASSETS = Path(__file__).resolve().parent / "assets"
 CSS = """
 <style>
 [data-testid="stMainBlockContainer"], .block-container {max-width: 860px; padding-top: 4.5rem;}
-header[data-testid="stHeader"] {background: transparent;}
+header[data-testid="stHeader"] {background: #F1F3EF;}
 [data-testid="stAppDeployButton"] {display: none;}
 [data-testid="stSidebarNav"] {padding-top: 0.5rem;}
 .pav-header {background: linear-gradient(135deg, #0F766E, #115E59); color: #fff;
@@ -78,6 +78,22 @@ header[data-testid="stHeader"] {background: transparent;}
   background: #FEF3C7; color: #78350F; margin-bottom: 10px;}
 .pav-info {border-radius: 12px; padding: 12px 16px; margin-top: 14px; font-size: 14px;
   background: #E0E7FF; color: #312E81;}
+/* Phones: smaller text so nothing is cut off at the edge */
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"], .block-container {padding-left: 1rem; padding-right: 1rem;}
+  .pav-header {padding: 14px 16px; gap: 12px;}
+  .pav-header > div {min-width: 0;}
+  .pav-title {font-size: 22px; overflow-wrap: anywhere;}
+  .pav-tag {font-size: 12px;}
+  .pav-badge {font-size: 13px; padding: 8px 10px;}
+  .pav-banner {flex-direction: column; align-items: flex-start; padding: 20px 18px;}
+  .pav-banner h2 {font-size: 22px;}
+  .pav-banner p {font-size: 14px;}
+  .pav-banner img {max-width: 70%; align-self: center;}
+  .pav-hero {padding: 18px;}
+  .pav-hero-price {font-size: 32px;}
+  .pav-verdict-title {font-size: 19px;}
+}
 </style>
 """
 

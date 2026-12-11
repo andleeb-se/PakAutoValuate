@@ -1,0 +1,16 @@
+brand,model,variant,year,price_pkr,price_outlier_flag,mileage_km,fuel_type,transmission,engine_cc,city,estimate,error_pct,abs_pct,train_count
+Power,Mini,Bus,2014,990000,False,10000.0,Petrol,Manual,1200.0,Karachi,3730000,276.4,276.4,0
+Suzuki,Carry,Unknown,1990,250000,False,20000.0,Petrol,Manual,800.0,Islamabad,730000,191.5,191.5,0
+Inverex,Xio,EV-220,2026,4500000,False,5500.0,Electric,Automatic,0.0,Islamabad,11280000,150.6,150.6,0
+Nissan,Sakura,X,2023,4600000,False,20000.0,Electric,Automatic,0.0,Gujranwala,10310000,124.1,124.1,3
+Nissan,Sakura,G,2023,4799000,False,33500.0,Electric,Automatic,0.0,Gujranwala,10090000,110.2,110.2,3
+Mitsubishi,Minicab,Unknown,2017,1180000,False,86500.0,Petrol,Automatic,660.0,Gujrat,2480000,109.8,109.8,2
+Nissan,Sunny,Unknown,1988,450000,False,350000.0,Petrol,Automatic,1600.0,Lahore,940000,109.8,109.8,12
+Toyota,Harrier,Unknown,2003,3000000,False,20000.0,Petrol,Automatic,3000.0,Karachi,5650000,88.5,88.5,4
+Toyota,Land Cruiser,Unknown,1984,2700000,False,100000.0,Diesel,Automatic,3000.0,Islamabad,5040000,86.6,86.6,102
+Suzuki,Ravi,Deckless,2016,700000,False,99000.0,Petrol,Manual,800.0,Islamabad,1290000,84.7,84.7,13
+Changan,Karvaan,Unknown,2006,535000,False,201689.0,Petrol,Manual,1000.0,Lahore,970000,80.7,80.7,28
+Mercedes Benz,C Class,E190,1993,1600000,False,180000.0,Diesel,Automatic,1996.0,Sargodha,2870000,79.4,79.4,36
+Toyota,Hilux,Unknown,2026,28000000,True,20.0,Electric,Automatic,0.0,Lahore,7270000,-74.0,74.0,82
+BMW,5 Series,6th (F10) Generation 530i,2010,5000000,False,200000.0,Petrol,Automatic,3000.0,Lahore,8640000,72.9,72.9,4
+Toyota,Hiace,TRH 219,2015,6800000,False,75000.0,Petrol,Automatic,2700.0,Lahore,11440000,68.3,68.3,8

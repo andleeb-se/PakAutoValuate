@@ -159,7 +159,7 @@ Year and engine size matter most. Mileage matters little, probably because most 
 
 - 9 of the 15 are rare models with fewer than 10 training listings.
 - 14 of the 15 are over-estimated: on rare, cheap and old cars the model guesses too high.
-- Median error is 14.0% for rare models vs 6.4% for common models, 26.5% for electric cars and 12.7% for cars under PKR 2 million.
+- Median error is 14.1% for rare models vs 6.4% for common models, 26.5% for electric cars and 12.8% for cars under PKR 2 million.
 - One likely data error was found: a Toyota Hilux 2026 listed as Electric with 0 cc.
 
 **10% verdict limit.** The median validation error is 6.75%, and 65.5% of validation cars are within 10% (87.0% within 20%). The 10% limit is wider than the typical error, but a verdict close to the 10% edge is uncertain, which is why the app also shows the likely range.

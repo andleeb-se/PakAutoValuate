@@ -11,13 +11,13 @@ with card():
     st.markdown(
         "We compare your car with similar listings from PakWheels and estimate "
         "a fair price in PKR. The likely range comes from how far our estimates "
-        "missed on cars we tested.")
+        "missed on validation cars.")
 
 with card():
     st.subheader("Reading the result")
     st.markdown(
         "- **Estimated fair price:** what similar cars were listed for.\n"
-        "- **Likely range:** about 80% of tested cars fell inside it.\n"
+        "- **Likely range:** about 80% of validation cars fell inside it.\n"
         "- **Deal verdict** (only if you enter an asking price):\n"
         "  - *Great Deal*: asking price is more than 10% below the estimate.\n"
         "  - *Fair Price*: within 10% above or below.\n"

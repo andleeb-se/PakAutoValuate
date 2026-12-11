@@ -31,8 +31,16 @@ with card():
          "Median error (%)": ["9.44", "6.75"]},
         index=["Linear Regression (baseline)", "Random Forest (used here)"])
     st.table(results)
-    st.caption("Validation set of 1,588 cars. Final test-set results will be "
-               "added after the final evaluation.")
+    st.caption("Validation set of 1,588 cars, used to choose the model.")
+
+    # Source: reports/test_results.md (test set, used once).
+    test_results = pd.DataFrame(
+        {"Mean error (PKR)": ["734,157", "488,901"],
+         "R² on log price": ["0.9307", "0.9502"],
+         "Median error (%)": ["8.86", "6.39"]},
+        index=["Linear Regression (baseline)", "Random Forest (used here)"])
+    st.table(test_results)
+    st.caption("Test set of 1,589 cars, used once for the final result.")
 
 with card():
     st.subheader("Known limits")

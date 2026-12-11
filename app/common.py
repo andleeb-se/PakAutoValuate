@@ -188,7 +188,7 @@ def show_result(estimate, low, high, asking, coverage):
         f'<div class="pav-hero-sub">Likely range: {pkr(low)} to {pkr(high)}</div>'
         f'{_bar(low, estimate, high, asking)}'
         f'<div class="pav-hero-note">The range comes from validation errors: about '
-        f'{coverage} of test cars fell inside it.</div></div>', unsafe_allow_html=True)
+        f'{coverage} of validation cars fell inside it.</div></div>', unsafe_allow_html=True)
 
 
 SEGMENT_INFO = {

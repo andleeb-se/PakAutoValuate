@@ -23,12 +23,12 @@ with st.expander("How is the price estimated?", expanded=True):
 with st.expander("What does the likely range mean?"):
     if low_pct:
         st.markdown(
-            f"For about 80% of the cars we tested, the real asking price was "
+            f"For about 80% of the validation cars, the real asking price was "
             f"between {low_pct}% and {high_pct}% of our estimate. The range shown "
             "is built from those results.")
     else:
         st.markdown("The range is built from how far our estimates missed on "
-                    "cars we tested.")
+                    "validation cars.")
 
 with st.expander("How is the deal verdict decided?"):
     st.markdown(
